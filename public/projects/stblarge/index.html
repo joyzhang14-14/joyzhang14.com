@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="STBLarge, an inference engine built from scratch that streams MoE experts from the SSD to run DeepSeek-V4.1-Flash-1017, Hy4-flash, GLM-5.3-Flash, and Qwen3.8-Flash-Next on a single DGX Spark.">
+  <title>STBLarge — Joy Zhang</title>
+  <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+  <link rel="icon" href="/favicon.png?v=3" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Joy Zhang">
+  <meta property="og:title" content="STBLarge — Joy Zhang">
+  <meta property="og:description" content="STBLarge, an inference engine built from scratch that streams MoE experts from the SSD to run DeepSeek-V4.1-Flash-1017, Hy4-flash, GLM-5.3-Flash, and Qwen3.8-Flash-Next on a single DGX Spark.">
+  <meta property="og:url" content="https://joyzhang14.com/projects/stblarge/">
+  <meta property="og:image" content="https://joyzhang14.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&display=swap">
+  <script src="/theme.js?v=3"></script>
+  <link rel="stylesheet" href="/styles.css?v=29">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="wordmark" href="/">Joy Zhang</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/projects/" aria-current="page">Projects</a><a href="/cv/Joy_Zhang_CV.pdf">CV</a><button class="theme-toggle" type="button" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button></nav></header>
+  <main id="main" class="wrap">
+    <h1 class="logo-title"><svg viewBox="55.2 55.2 3147.5 689.6" aria-hidden="true" focusable="false"><path class="logo-shade-1" fill-rule="evenodd" d="M346.1 644.3L295.8 694.5L159.3 694.5L346.1 507.8Z"/><path class="logo-shade-1" d="M344.6 645.8L297.4 693.0L298.1 693.8L345.4 646.6Z"/><path class="logo-shade-2" fill-rule="evenodd" d="M694.5 105.5L565.2 234.8L475.4 234.8L604.7 105.5ZM335.3 464.7L55.2 744.8L55.2 608.3L198.9 464.7Z"/><path class="logo-shade-2" d="M477.0 233.2L603.2 107.0L602.4 106.2L476.2 232.5ZM201.0 464.7L333.2 464.7L333.2 463.6L201.0 463.6Z"/><path class="logo-orange" fill-rule="evenodd" d="M604.7 105.5L475.4 234.8L216.8 234.8L216.8 335.3L328.2 335.3L198.9 464.7L87.5 353.3L87.5 234.8L216.8 105.5ZM798.7 191.7L525.7 464.7L475.4 464.7L475.4 378.4L798.7 55.2ZM1921.4 478.0L1921.4 238.4L1989.2 238.4L1989.2 487.1A21.7 21.7 0 0 0 2010.9 508.8L2156.5 508.8L2130.3 564.8L2008.2 564.8A86.8 86.8 0 0 1 1921.4 478.0ZM2203.5 372.2L2203.5 316.2L2338.2 316.2A86.8 86.8 0 0 1 2425.0 403.0L2425.0 564.8L2252.3 564.8A72.3 72.3 0 0 1 2180.0 492.5L2180.0 480.3A72.3 72.3 0 0 1 2252.3 407.9L2357.2 407.9L2357.2 393.9A21.7 21.7 0 0 0 2335.5 372.2L2203.5 372.2ZM2247.8 487.1L2247.8 485.7A21.7 21.7 0 0 1 2269.5 464.0L2357.2 464.0L2357.2 508.8L2269.5 508.8A21.7 21.7 0 0 1 2247.8 487.1ZM2472.1 564.8L2472.1 403.0A86.8 86.8 0 0 1 2558.9 316.2L2633.9 316.2L2633.9 372.2L2561.6 372.2A21.7 21.7 0 0 0 2539.9 393.9L2539.9 564.8L2472.1 564.8ZM2653.8 478.0L2653.8 403.0A86.8 86.8 0 0 1 2740.6 316.2L2907.0 316.2L2907.0 569.3A86.8 86.8 0 0 1 2820.2 656.2L2680.0 656.2L2680.0 600.1L2817.5 600.1A21.7 21.7 0 0 0 2839.2 578.4L2839.2 372.2L2743.3 372.2A21.7 21.7 0 0 0 2721.6 393.9L2721.6 487.1A21.7 21.7 0 0 0 2743.3 508.8L2832.0 508.8L2805.8 564.8L2740.6 564.8A86.8 86.8 0 0 1 2653.8 478.0ZM2950.4 478.0L2950.4 403.0A86.8 86.8 0 0 1 3037.2 316.2L3115.9 316.2A86.8 86.8 0 0 1 3202.7 403.0L3202.7 469.0L3018.2 469.0L3018.2 487.1A21.7 21.7 0 0 0 3039.9 508.8L3186.4 508.8L3186.4 564.8L3037.2 564.8A86.8 86.8 0 0 1 2950.4 478.0ZM3018.2 412.9L3018.2 393.9A21.7 21.7 0 0 1 3039.9 372.2L3113.2 372.2A21.7 21.7 0 0 1 3134.9 393.9L3134.9 412.9L3018.2 412.9Z"/><path class="logo-orange" d="M326.6 336.9L200.4 463.1L201.2 463.9L327.4 337.6ZM635.5 354.8L527.3 463.1L528.0 463.9L636.3 355.6Z"/><path class="logo-ink" fill-rule="evenodd" d="M346.1 453.9L335.3 464.7L198.9 464.7L346.1 317.4ZM734.1 450.3L734.1 565.2L604.7 694.5L295.8 694.5L425.1 565.2L604.7 565.2L604.7 464.7L525.7 464.7L637.1 353.3ZM981.8 342.8L981.8 325.2A86.8 86.8 0 0 1 1068.6 238.4L1248.6 238.4L1222.4 294.5L1071.3 294.5A21.7 21.7 0 0 0 1049.6 316.2L1049.6 351.9A21.7 21.7 0 0 0 1071.3 373.6L1169.0 373.6A86.8 86.8 0 0 1 1255.8 460.4L1255.8 478.0A86.8 86.8 0 0 1 1169.0 564.8L978.2 564.8L1004.3 508.8L1166.3 508.8A21.7 21.7 0 0 0 1188.0 487.1L1188.0 451.3A21.7 21.7 0 0 0 1166.3 429.6L1068.6 429.6A86.8 86.8 0 0 1 981.8 342.8ZM1276.6 294.5L1276.6 238.4L1556.0 238.4L1556.0 294.5L1450.2 294.5L1450.2 564.8L1382.4 564.8L1382.4 294.5L1276.6 294.5ZM1592.2 294.5L1592.2 238.4L1777.6 238.4A86.8 86.8 0 0 1 1864.4 325.2L1864.4 335.4A86.8 86.8 0 0 1 1839.0 396.7L1835.5 400.3L1850.7 415.5A86.8 86.8 0 0 1 1876.1 476.9L1876.1 478.0A86.8 86.8 0 0 1 1789.3 564.8L1592.2 564.8L1592.2 332.4L1660.0 332.4L1660.0 372.2L1774.9 372.2A21.7 21.7 0 0 0 1796.6 350.5L1796.6 316.2A21.7 21.7 0 0 0 1774.9 294.5L1592.2 294.5ZM1660.0 508.8L1660.0 428.3L1786.6 428.3A21.7 21.7 0 0 1 1808.3 450.0L1808.3 487.1A21.7 21.7 0 0 1 1786.6 508.8L1660.0 508.8Z"/></svg><span class="visually-hidden">STBLarge</span></h1>
+    <p>An inference engine, built from scratch, for running models larger than a machine's memory at high speed. It runs four models on a single NVIDIA DGX Spark: DeepSeek-V4.1-Flash-1017, Hy4-flash, GLM-5.3-Flash, and Qwen3.8-Flash-Next.</p>
+    <p>Their weights take 475, 410, 306, and 335 GiB, 3.9, 3.4, 2.5, and 2.8 times the machine's memory, so most of each model stays on the SSD while it runs. The weights are used as released, with no further quantization. Same quality as the official implementation.</p>
+    <p>I am now working on Qwen4-35B at full precision and on Inkling 2 Small.</p>
+    <p class="links">C · C++ · CUDA · Python · AGPL-3.0 · <a href="https://github.com/joyzhang14-14/STBLarge">GitHub</a> · <a href="/projects/stblarge/STBLarge-technical-report.pdf">Technical report</a></p>
+    <section>
+      <h2>Technical report</h2>
+      <p><a href="/projects/stblarge/STBLarge-technical-report.pdf">STBLarge: Making Expert Prefetching Pay Off</a><br><span class="muted">Joy Zhang · December 2026 · 33 pages</span></p>
+    </section>
+    <section>
+      <h2>Speed</h2>
+      <div class="table-wrap"><table class="data">
+        <thead><tr><th>Model</th><th>Decode avg.</th><th>Fastest sample</th><th>Prefill</th></tr></thead>
+        <tbody><tr><td>DeepSeek-V4.1-Flash-1017<br><span class="muted">original weights, 475 GiB</span></td><td>20.8</td><td>29.8<br><span class="muted">C code</span></td><td>277</td></tr><tr><td>Hy4-flash<br><span class="muted">official BF16 weights, 410 GiB</span></td><td>13.6</td><td>17.4<br><span class="muted">C code</span></td><td>151</td></tr><tr><td>GLM-5.3-Flash<br><span class="muted">official FP8 weights, 306 GiB</span></td><td>7.5</td><td>9.2<br><span class="muted">chat</span></td><td>177</td></tr><tr><td>Qwen3.8-Flash-Next<br><span class="muted">official BF16 weights, 335 GiB</span></td><td>32.7</td><td>41.8<br><span class="muted">C code</span></td><td>229</td></tr><tr><td>Qwen3.8-Flash-Next<br><span class="muted">third-party NVFP4 weights, 99 GiB</span></td><td>63.1</td><td>88.0<br><span class="muted">simple tool call</span></td><td>319</td></tr></tbody>
+      </table></div>
+      <ul class="points muted">
+        <li>Speeds in tok/s as of Dec 8, 2026, single stream.</li>
+        <li>Decode avg. is the average generation speed over 13 samples, with greedy decoding and prefill excluded.</li>
+        <li>The samples are code, prose, chat, tool calls, a multi-turn agent, long input, and long output. Every sample starts cold.</li>
+        <li>Prefill is listed separately and varies with prompt length.</li>
+      </ul>
+      <div class="table-wrap"><table class="data">
+        <thead><tr><th>Engine version</th><th>Average, tok/s</th></tr></thead>
+        <tbody><tr><td>Nov 7</td><td>15.08</td></tr><tr><td>Nov 12</td><td>19.60</td></tr><tr><td>Nov 14</td><td>20.23</td></tr><tr><td>Nov 18</td><td>20.82</td></tr></tbody>
+      </table></div>
+      <p class="muted">DeepSeek-V4.1-Flash-1017 on the same 13 samples across engine versions, one full run each. The expert cache sets much of the speed: in a test on Nov 9, leaving 20, 35 or 50 GiB of memory to other programs lowered the average by 8%, 18% and 29%.</p>
+    </section>
+    <p>So far, I have developed and tested the engine on one DGX Spark. I would be glad to bring it to other machines. My contact details are on the <a href="/">home page</a>.</p>
+    <p><a href="/projects/">All projects</a></p>
+  </main>
+  <footer class="site-footer wrap"><span>© 2026 Joy Zhang</span></footer>
+</body>
+</html>
